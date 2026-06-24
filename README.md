@@ -17,3 +17,22 @@
 1. Установи зависимости:
 ```bash
 pip install -r requirements.txt
+```
+2. Запусти приложение:
+ ```  
+python main.py
+```
+Структура
+aboutme/
+├── main.py              # Точка входа
+├── requirements.txt     # Зависимости
+├── media/               # Изображения (profile.png, ...)
+└── app/
+    ├── application.py   # Главное окно
+    ├── styles.py        # Единые стили
+    ├── tabs/            # Вкладки
+    │   ├── about_tab.py
+    │   ├── projects_tab.py
+    │   └── contacts_tab.py
+    └── utils/
+        └── helpers.py   # Утилиты
