@@ -22,16 +22,3 @@ pip install -r requirements.txt
  ```  
 python main.py
 ```
-aboutme/
-├── main.py              # Точка входа
-├── requirements.txt     # Зависимости
-├── media/               # Изображения (profile.png, ...)
-└── app/
-    ├── application.py   # Главное окно
-    ├── styles.py        # Единые стили
-    ├── tabs/            # Вкладки
-    │   ├── about_tab.py
-    │   ├── projects_tab.py
-    │   └── contacts_tab.py
-    └── utils/
-        └── helpers.py   # Утилиты
