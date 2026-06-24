@@ -22,7 +22,6 @@ pip install -r requirements.txt
  ```  
 python main.py
 ```
-Структура
 aboutme/
 ├── main.py              # Точка входа
 ├── requirements.txt     # Зависимости
